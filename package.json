@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Implementation of Kruskal's algorithm for finding a minimum spanning forest of an unidirected edge-weighted graph.",
   "main": "dist/index.js",
-  "types": "dist/index.d.js",
+  "types": "dist/index.d.ts",
   "scripts": {
     "test": "jest",
     "prepublishOnly": "eslint . --ext .ts",
